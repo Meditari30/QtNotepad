@@ -1,0 +1,7 @@
+macOS 构建说明： 把整个 QtNotepad 文件夹拷贝到 Mac 上，安装 Qt 6（brew install qt@6 cmake），然后：
+
+  cd QtNotepad && mkdir build && cd build
+  cmake .. -DCMAKE_PREFIX_PATH=$(brew --prefix qt@6)
+  cmake --build .
+
+  会生成 QtNotepad.app 应用包

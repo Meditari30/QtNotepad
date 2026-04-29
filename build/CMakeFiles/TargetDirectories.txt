@@ -1,0 +1,5 @@
+C:/Users/Admin/Desktop/QtNotepad/build/CMakeFiles/QtNotepad.dir
+C:/Users/Admin/Desktop/QtNotepad/build/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Desktop/QtNotepad/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Admin/Desktop/QtNotepad/build/CMakeFiles/QtNotepad_autogen_timestamp_deps.dir
+C:/Users/Admin/Desktop/QtNotepad/build/CMakeFiles/QtNotepad_autogen.dir
